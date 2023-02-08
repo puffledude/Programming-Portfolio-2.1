@@ -16,6 +16,11 @@ public class AuctionHouse {
     public ArrayList<Item> getItems() {
         return items;
     }
+    public Item getItem(int index){
+        Item item = items.get(index);
+        return item;
+    }
+
 
     public void setItems(ArrayList<Item> items) {
         this.items = items;
