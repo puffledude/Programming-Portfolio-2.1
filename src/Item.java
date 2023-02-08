@@ -46,4 +46,12 @@ public class Item {
     public void setType(String type) {
         this.type = type;
     }
+
+    public Item(String lot, String buyer, double price, int year, String type){
+        setLot(lot);
+        setBuyer(buyer);
+        setPrice(price);
+        setYear(year);
+        setType(type);
+    }
 }
