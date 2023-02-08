@@ -1,17 +1,17 @@
 package src;
 
 public class Item {
-    private String lot;
+    private String lot;  // Defines the elements in the items
     private String buyer;
     private double price;
     private int year;
     private String type;
 
-    public String getLot() {
+    public String getLot() {  // Gets lot element of an item
         return lot;
     }
 
-    public void setLot(String lot) {
+    public void setLot(String lot) {  //Sets lot number
         this.lot = lot;
     }
 
@@ -47,8 +47,10 @@ public class Item {
         this.type = type;
     }
 
+
+    //Constructor for Item class
     public Item(String lot, String buyer, double price, int year, String type){
-        setLot(lot);
+        setLot(lot);  // Uses setter methods to ensure validation
         setBuyer(buyer);
         setPrice(price);
         setYear(year);
