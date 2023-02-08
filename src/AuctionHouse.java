@@ -3,7 +3,7 @@ import java.util.ArrayList; // Imports ArrayList class
 
 public class AuctionHouse {
     private String name;  // Defines name element
-    private ArrayList<Item> items = new ArrayList<>();  // Defines list of items
+    private ArrayList<Item> items;  // Defines list of items
 
     public String getName() {
         return name;
@@ -20,8 +20,12 @@ public class AuctionHouse {
         return items.get(index);
     }
 
-
     public void setItems(ArrayList<Item> items) {
         this.items = items;
+    }
+
+    public AuctionHouse(String name){
+        setName(name);
+        this.items = new ArrayList<>();
     }
 }
