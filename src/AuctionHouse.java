@@ -17,8 +17,7 @@ public class AuctionHouse {
         return items;
     }
     public Item getItem(int index){
-        Item item = items.get(index);
-        return item;
+        return items.get(index);
     }
 
 
