@@ -25,6 +25,18 @@ public class AuctionHouse {
         this.items = items;
     }
 
+    public Item Highestprice(){
+        double max = 0;
+        Item highest;
+        items.forEach((item -> {
+            if (item.getPrice() > max){
+                 max = item.getPrice();
+                 highest = item;
+            }
+        }));
+        return highest;
+    }
+
     public AuctionHouse(String name){  // Constructor for AuctionHouse class
         setName(name);
         this.items = new ArrayList<>();
