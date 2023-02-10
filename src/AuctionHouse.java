@@ -24,16 +24,22 @@ public class AuctionHouse {
     public void setItems(ArrayList<Item> items) { // Sets Arraylist
         this.items = items;
     }
+    public void addItem(Item new_item){this.items.add(new_item);}
 
-    public Item Highestprice(){
-        double max = 0;
+    public Item Highestprice() {
         Item highest;
-        items.forEach((item -> {
-            if (item.getPrice() > max){
-                 max = item.getPrice();
-                 highest = item;
-            }
-        }));
+        try {
+            double max = 0;
+            items.forEach((item -> {
+                if (item.getPrice() > max) {
+                    max = item.getPrice();
+                    highest = item;
+                }
+            }));
+        } catch (IndexOutOfBoundsException ex) {
+            System.out.println("Array does not have any items in it");
+        }
+
         return highest;
     }
 
