@@ -30,16 +30,43 @@ public class AuctionHouse {
         this.items = new ArrayList<>();
     }
     public Item Highestprice() {
-        Item highest = this.items.get(0);
+        Item highest = this.items.get(0);  // prevents errors where the array is empty and cannot return
         double max = highest.getPrice();
         int length = items.size();
-        Item[]  list =  this.items.toArray(new Item[length]);
-        for (Item item: list) {
-            if(item.getPrice()>max){
+        Item[]  list =  this.items.toArray(new Item[length]);  //turns the arraylist into an array
+        for (Item item: list) { // for every item in the list
+            if(item.getPrice()>max){  // if the new item is
                 highest = item;
                 max = item.getPrice();
             }
 
-        }return highest;}}
+        }return highest;}
+
+    public double Averageprice(int year){  // Gets average price of items in a given year
+        int length = items.size();  // gets length of arraylist
+        Item[]  list =  this.items.toArray(new Item[length]); // converts arraylist to array
+        int total = 0; // total price of all items from a year
+        int num = 0;  // number of elements
+        for (Item item: list){ // for each element in the array, if an item was sold in the year given, it's price is
+            // added to the total and num goes up by one
+            if (item.getYear() == year){
+                total += item.getPrice();
+                num+=1;
+            }
+        }
+        double average;
+        if (num == 0){  // if the number of items in the array is 0, return 0 as the average
+            average = 0;
+        }
+        else {
+            average = (total/num);  // Calculates average
+        }
+
+        return average;  // returns average
+    }
+
+
+
+}
 
 
