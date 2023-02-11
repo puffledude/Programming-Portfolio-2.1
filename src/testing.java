@@ -1,6 +1,7 @@
 import src.Item;
 import src.AuctionHouse;
-//import src.AuctionHouse;
+
+import java.util.Arrays;
 
 public class testing {
     static Item i1 = new Item("90182","Mr Stevens",
@@ -41,16 +42,24 @@ public class testing {
         }
         return truth;
     }
-
-//    public static boolean list_test(){
-//        new_inn.addItem(i1);
-//        new_inn.addItem(i2);
-//        new_inn.addItem(i3);
-//
-//
-//    }
+    public static boolean list_test(){
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
+        new_inn.addItem(i1);
+        new_inn.addItem(i2);
+        new_inn.addItem(i3);
+        Item[] test_list = new Item[2];
+        test_list[0] = i1;
+        test_list[1] = i2;
+        Item[] result = new_inn.Pricelist(400);
+        boolean truth = false;
+        if (Arrays.equals(test_list,result)){
+            truth = true;
+        }
+        return truth;
+    }
     public static void main(String[] args) {
         System.out.println(price_test());
         System.out.println(average_test());
+        System.out.println(list_test());
     }
 }
