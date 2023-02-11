@@ -47,6 +47,16 @@ public class Item {
         this.type = type;
     }
 
+    @Override
+    public String toString() {
+        return "Item{" +
+                "lot='" + lot + '\'' +
+                ", buyer='" + buyer + '\'' +
+                ", price=" + price +
+                ", year=" + year +
+                ", type='" + type + '\'' +
+                '}';
+    }
 
     //Constructor for Item class
     public Item(String lot, String buyer, double price, int year, String type){
