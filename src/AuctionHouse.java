@@ -44,7 +44,7 @@ public class AuctionHouse {
 
     public double Averageprice(int year){  // Gets average price of items in a given year
         double average;
-        int length = items.size();
+        int length = items.size();  // gets length of the array list
         if (length == 0){  // if the number of items in the array is 0, return 0 as the average
             average = 0;
         }
@@ -62,11 +62,22 @@ public class AuctionHouse {
             average = (total/ num);
 
         }
-          // gets length of arraylist
 
         return average;  // returns average
     }
-
+    public Item[] Pricelist(double amount){
+        int length = items.size();  // gets length of the array list
+        Item[]  list =  this.items.toArray(new Item[length]);  // Converts Array list into an array
+        ArrayList<Item> price_list = new ArrayList<>();
+        int num = 0;
+        for (Item item: list){
+            if (item.getPrice() < amount){
+                price_list.add(item);
+                num+=1;
+            }
+        }
+        return price_list.toArray(new Item[num]);
+    }
 
 
 }
