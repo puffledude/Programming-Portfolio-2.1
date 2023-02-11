@@ -25,26 +25,21 @@ public class AuctionHouse {
         this.items = items;
     }
     public void addItem(Item new_item){this.items.add(new_item);}
-
-    public Item Highestprice() {
-        Item highest;
-        try {
-            double max = 0;
-            items.forEach((item -> {
-                if (item.getPrice() > max) {
-                    max = item.getPrice();
-                    highest = item;
-                }
-            }));
-        } catch (IndexOutOfBoundsException ex) {
-            System.out.println("Array does not have any items in it");
-        }
-
-        return highest;
-    }
-
     public AuctionHouse(String name){  // Constructor for AuctionHouse class
         setName(name);
         this.items = new ArrayList<>();
     }
-}
+    public Item Highestprice() {
+        Item highest = this.items.get(0);
+        double max = highest.getPrice();
+        int length = items.size();
+        Item[]  list =  this.items.toArray(new Item[length]);
+        for (Item item: list) {
+            if(item.getPrice()>max){
+                highest = item;
+                max = item.getPrice();
+            }
+
+        }return highest;}}
+
+
