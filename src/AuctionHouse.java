@@ -71,7 +71,7 @@ public class AuctionHouse {
         ArrayList<Item> price_list = new ArrayList<>();
         int num = 0;
         for (Item item: list){
-            if (item.getPrice() < amount){
+            if (item.getPrice() > amount){
                 price_list.add(item);
                 num+=1;
             }
