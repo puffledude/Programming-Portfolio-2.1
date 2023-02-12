@@ -43,8 +43,15 @@ public class Reporting {
         }
         return  Highest;
     }
+    public AuctionHouse HighestAuctionhouse(int year){
+        AuctionHouse[] array = array_gen(Auctionhouses);
+        AuctionHouse highest = array[0];
+        for (AuctionHouse ah: array){
+            if (ah.Averageprice(year)> highest.Averageprice(year)){
+                highest = ah;
+            }
+        }
+        return highest;
+    }
 
-//    public AuctionHouse HighestAuctionhouse(int year){
-//        int length = Auctionhouses.size();
-//    }
 }
