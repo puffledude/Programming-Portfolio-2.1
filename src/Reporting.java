@@ -8,6 +8,18 @@ public class Reporting {
         this.Auctionhouses = new ArrayList<>();
     }
 
+    public ArrayList<AuctionHouse> getAuctionhouses() {
+        return Auctionhouses;
+    }
+
+    public void setAuctionhouses(ArrayList<AuctionHouse> auctionhouses) {
+        Auctionhouses = auctionhouses;
+    }
+
+    public void addAuctionHouse(AuctionHouse Ah){
+        this.Auctionhouses.add(Ah);
+    }
+
     public Item Highestrecorded(){
         int length = Auctionhouses.size();
         AuctionHouse[]  list =  this.Auctionhouses.toArray(new AuctionHouse[length]);
