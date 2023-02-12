@@ -29,11 +29,16 @@ public class AuctionHouse {
         setName(name);
         this.items = new ArrayList<>();
     }
+
+    private Item[] array_gen(ArrayList<Item> items){  // Private function that turns the array list into an array
+        int length = items.size();  //gets length of arraylist
+        return this.items.toArray(new Item[length]);  // returns array
+    }
+
     public Item Highestprice() {
         Item highest = this.items.get(0);  // prevents errors where the array is empty and cannot return
         double max = highest.getPrice();
-        int length = items.size();
-        Item[]  list =  this.items.toArray(new Item[length]);  //turns the arraylist into an array
+        Item[]  list =  array_gen(items);//turns the arraylist into an array
         for (Item item: list) { // for every item in the list
             if(item.getPrice()>max){  // if the new item is
                 highest = item;
@@ -49,7 +54,7 @@ public class AuctionHouse {
             average = 0;
         }
         else{
-            Item[]  list =  this.items.toArray(new Item[length]); // converts arraylist to array
+            Item[]  list =  array_gen(items); // converts arraylist to array
             int total = 0; // total price of all items from a year
             int num = 0;  // number of elements
             for (Item item: list){ // for each element in the array, if an item was sold in the year given, it's price is
@@ -66,8 +71,7 @@ public class AuctionHouse {
         return average;  // returns average
     }
     public Item[] Pricelist(double amount){
-        int length = items.size();  // gets length of the array list
-        Item[]  list =  this.items.toArray(new Item[length]);  // Converts Array list into an array
+        Item[]  list =  array_gen(items);  // Converts Array list into an array
         ArrayList<Item> price_list = new ArrayList<>();
         int num = 0;
         for (Item item: list){
