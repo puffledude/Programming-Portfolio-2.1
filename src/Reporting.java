@@ -16,14 +16,18 @@ public class Reporting {
         Auctionhouses = auctionhouses;
     }
 
+    private AuctionHouse[] array_gen(ArrayList<AuctionHouse> list){
+        int length = list.size();
+        return list.toArray(new AuctionHouse[length]);
+    }
+
     public void addAuctionHouse(AuctionHouse Ah){
         this.Auctionhouses.add(Ah);
     }
 
     public Item Highestrecorded(){
         int length = Auctionhouses.size();
-        AuctionHouse[]  list =  this.Auctionhouses.toArray(new AuctionHouse[length]);
-
+        AuctionHouse[]  list =  array_gen(Auctionhouses);
         Item[] high_list = new Item[length];
         int num =0;
         for (AuctionHouse Ah: list){
@@ -39,4 +43,8 @@ public class Reporting {
         }
         return  Highest;
     }
+
+//    public AuctionHouse HighestAuctionhouse(int year){
+//        int length = Auctionhouses.size();
+//    }
 }
