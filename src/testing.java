@@ -6,9 +6,9 @@ import java.util.Arrays;
 
 public class testing {
     static Item i1 = new Item("90182","Mr Stevens",
-            450,2012,"Wardrobe" );
+            450,2012,"Painting" );
     static Item i2 = new Item("435354", "Mrs Louis",600,
-            2019,"Table");
+            2019,"Furniture");
     static Item i3 = new Item("435354", "Mrs Louis", 400,2019,"Sculpture");
 
     AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
@@ -17,6 +17,7 @@ public class testing {
         AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
+        System.out.println(i1.getType());
         Item highest = new_inn.Highestprice();
         boolean truth = false;
         if (highest.equals(i2)){
