@@ -44,7 +44,20 @@ public class Item {
     }
 
     public void setType(String type) {
-        this.type = type;
+        String[] valid = {"Sculpture", "Painting", "Furniture"};
+        boolean correct = false;
+        for (String element: valid){
+            if (element == type){
+                correct = true;
+            }
+        }
+        if (correct){
+            this.type = type;
+        }
+        else{
+            throw new IllegalArgumentException();
+        }
+
     }
 
     @Override
