@@ -1,5 +1,6 @@
 import src.Item;
 import src.AuctionHouse;
+import src.Reporting;
 
 import java.util.Arrays;
 
@@ -57,9 +58,28 @@ public class testing {
         }
         return truth;
     }
+
+    public static boolean All_time_highest(){
+        Reporting reporter = new Reporting();
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction house");
+        new_inn.addItem(i1);
+        new_inn.addItem(i2);
+        AuctionHouse old_time = new AuctionHouse("Old Timer Auction house");
+        old_time.addItem(i3);
+        reporter.addAuctionHouse(new_inn);
+        reporter.addAuctionHouse(old_time);
+        Item result = reporter.Highestrecorded();
+        boolean truth = false;
+        if (result.equals(i2)){
+            truth = true;
+        }
+        return truth;
+    }
+
     public static void main(String[] args) {
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
+        System.out.println(All_time_highest());
     }
 }
