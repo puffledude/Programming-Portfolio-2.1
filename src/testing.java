@@ -9,7 +9,9 @@ public class testing {
             450,2012,"Painting" );
     static Item i2 = new Item("435354", "Mrs Louis",600,
             2019,"Furniture");
-    static Item i3 = new Item("435354", "Mrs Louis", 400,2019,"Sculpture");
+    static Item i3 = new Item("435354", "Mrs Louis", 400,
+            2019,"Sculpture");
+    static Item i4 = new Item("4348378", "Mr Griffin", 700,2019,"Painting");
 
     AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
 
@@ -77,10 +79,28 @@ public class testing {
         return truth;
     }
 
+    public static boolean Highauctiontest(){
+        Reporting reporter = new Reporting();
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction house");
+        new_inn.addItem(i1);
+        new_inn.addItem(i2);
+        AuctionHouse old_time = new AuctionHouse("Old Timer Auction house");
+        old_time.addItem(i3);
+        old_time.addItem(i4);
+        reporter.addAuctionHouse(new_inn);
+        reporter.addAuctionHouse(old_time);
+        boolean truth = false;
+        if (reporter.HighestAuctionhouse(2019).equals(new_inn)){
+            truth = true;
+        }
+        return truth;
+    }
+
     public static void main(String[] args) {
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
         System.out.println(All_time_highest());
+        System.out.println(Highauctiontest());
     }
 }
