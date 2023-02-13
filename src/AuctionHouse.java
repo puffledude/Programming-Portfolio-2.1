@@ -2,6 +2,11 @@ package src;
 import java.util.ArrayList; // Imports ArrayList class
 
 public class AuctionHouse {
+    public AuctionHouse(String name){  // Constructor for AuctionHouse class
+        setName(name);
+        this.items = new ArrayList<>();
+    }
+
     private String name;  // Defines name element
     private ArrayList<Item> items;  // Defines list of items
 
@@ -25,10 +30,6 @@ public class AuctionHouse {
         this.items = items;
     }
     public void addItem(Item new_item){this.items.add(new_item);}
-    public AuctionHouse(String name){  // Constructor for AuctionHouse class
-        setName(name);
-        this.items = new ArrayList<>();
-    }
 
     private Item[] array_gen(ArrayList<Item> items){  // Private function that turns the array list into an array
         int length = items.size();  //gets length of arraylist

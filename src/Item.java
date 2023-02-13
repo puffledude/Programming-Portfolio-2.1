@@ -1,6 +1,16 @@
 package src;
 
 public class Item {
+
+    //Constructor for Item class
+    public Item(String lot, String buyer, double price, int year, String type){
+        setLot(lot);  // Uses setter methods to ensure validation
+        setBuyer(buyer);
+        setPrice(price);
+        setYear(year);
+        setType(type);
+    }
+
     private String lot;  // Defines the elements in the items
     private String buyer;
     private double price;
@@ -71,12 +81,5 @@ public class Item {
                 '}';
     }
 
-    //Constructor for Item class
-    public Item(String lot, String buyer, double price, int year, String type){
-        setLot(lot);  // Uses setter methods to ensure validation
-        setBuyer(buyer);
-        setPrice(price);
-        setYear(year);
-        setType(type);
-    }
+
 }

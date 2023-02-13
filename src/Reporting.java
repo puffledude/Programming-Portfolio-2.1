@@ -3,10 +3,12 @@ package src;
 import java.util.ArrayList;
 
 public class Reporting {
-    private ArrayList<AuctionHouse> Auctionhouses;
+
     public Reporting(){
         this.Auctionhouses = new ArrayList<>();
     }
+    private ArrayList<AuctionHouse> Auctionhouses;
+
 
     public ArrayList<AuctionHouse> getAuctionhouses() {
         return Auctionhouses;
