@@ -2,6 +2,7 @@ import src.Item;
 import src.AuctionHouse;
 import src.Reporting;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 
 public class testing {
@@ -51,12 +52,15 @@ public class testing {
         new_inn.addItem(i1);
         new_inn.addItem(i2);
         new_inn.addItem(i3);
-        Item[] test_list = new Item[2];
-        test_list[0] = i1;
-        test_list[1] = i2;
-        Item[] result = new_inn.Pricelist(400);
+        ArrayList<Item> test = new ArrayList<>();
+        test.add(i1);
+        test.add(i2);
+//        Item[] test_list = new Item[2];
+//        test_list[0] = i1;
+//        test_list[1] = i2;
+        ArrayList<Item> result = new_inn.Pricelist(400);
         boolean truth = false;
-        if (Arrays.equals(test_list,result)){
+        if (result.equals(test)){
             truth = true;
         }
         return truth;
