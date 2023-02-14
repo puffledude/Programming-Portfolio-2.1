@@ -32,16 +32,15 @@ public class AuctionHouse {
     public void addItem(Item new_item){this.items.add(new_item);}
 
     private Item[] array_gen(ArrayList<Item> items){  // Private function that turns the array list into an array
-        int length = items.size();  //gets length of arraylist
+         int length = items.size();  //gets length of arraylist
         return this.items.toArray(new Item[length]);  // returns array
     }
 
     public Item Highestprice() {
-        Item highest = this.items.get(0);  // prevents errors where the array is empty and cannot return
-        double max = highest.getPrice();
-        Item[]  list =  array_gen(items);//turns the arraylist into an array
-        for (Item item: list) { // for every item in the list
-            if(item.getPrice()>max){  // if the new item is
+        Item highest = null;  //prevents errors where the array is empty and cannot return
+        double max = 0;
+        for (Item item: items) { // for every item in the list
+            if(item.getPrice()>max){  // if the new items price is greater than the current max
                 highest = item;
                 max = item.getPrice();
             }
@@ -55,11 +54,10 @@ public class AuctionHouse {
             average = 0;
         }
         else{
-            Item[]  list =  array_gen(items); // converts arraylist to array
             int total = 0; // total price of all items from a year
             int num = 0;  // number of elements
-            for (Item item: list){ // for each element in the array, if an item was sold in the year given, it's price is
-                // added to the total and num goes up by one
+            for (Item item: items){ // for each element in the array, if an item was sold in the year given, it's price
+                // is added to the total and num goes up by one
                 if (item.getYear() == year){
                     total += item.getPrice();
                     num+=1;
@@ -71,17 +69,16 @@ public class AuctionHouse {
 
         return average;  // returns average
     }
-    public Item[] Pricelist(double amount){
-        Item[]  list =  array_gen(items);  // Converts Array list into an array
+    public ArrayList<Item> Pricelist(double amount){
         ArrayList<Item> price_list = new ArrayList<>();
         int num = 0;
-        for (Item item: list){
+        for (Item item: items){
             if (item.getPrice() > amount){
                 price_list.add(item);
                 num+=1;
             }
         }
-        return price_list.toArray(new Item[num]);
+        return price_list;
     }
 
 
