@@ -1,6 +1,5 @@
 package src;
 import java.util.ArrayList;
-import java.util.InvalidPropertiesFormatException;
 import java.util.Objects;
 import java.util.Scanner;
 public class ReportingIO {
