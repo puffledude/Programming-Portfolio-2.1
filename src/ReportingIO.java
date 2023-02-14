@@ -17,7 +17,7 @@ public class ReportingIO {
             new_auction_house(reporter);
         }
         else if (Objects.equals(get,2)){
-
+            new_item(reporter);
         }
     }
 
@@ -97,7 +97,7 @@ public class ReportingIO {
             num+=1;
         }
         int result = Integer.parseInt(input.nextLine());
-        AuctionHouse chosen = reporter.getAuctionhouses().get(num-1);
+        AuctionHouse chosen = reporter.getAuctionhouses().get(result-1);
         System.out.println("Enter lot number");
         String lot = input.next();
         System.out.println("Enter buyer");
@@ -107,6 +107,8 @@ public class ReportingIO {
         String type = item_type_get();
         Item new_item = new Item(lot,buyer,price,year,type);
         chosen.addItem(new_item);
+        reporter.replaceAuctionhouse(chosen,result-1);
+
 
     }
     public static void main(String[] args) {
