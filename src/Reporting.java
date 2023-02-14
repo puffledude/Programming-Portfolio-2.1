@@ -19,6 +19,9 @@ public class Reporting {
         Auctionhouses = auctionhouses;
     }
 
+    public void replaceAuctionhouse(AuctionHouse replacement, int index){
+        this.Auctionhouses.set(index, replacement);
+    }
     public void addAuctionHouse(AuctionHouse Ah){
         this.Auctionhouses.add(Ah);
     }
