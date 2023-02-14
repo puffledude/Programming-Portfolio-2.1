@@ -14,6 +14,9 @@ public class ReportingIO {
         if (Objects.equals(get, "1")){
             new_auction_house(reporter);
         }
+        else if (Objects.equals(get,"2")){
+
+        }
     }
 
     public static void new_auction_house(Reporting reporter){
@@ -24,6 +27,21 @@ public class ReportingIO {
         reporter.addAuctionHouse(new_ah);
         System.out.println("Auction house added");
         main_menu(reporter);
+    }
+
+    public static void new_item(Reporting reporter){
+        if (reporter.getAuctionhouses().size()==0){
+            System.out.println("No auction houses in system. At least one is needed to " +
+                    "add an item to");
+            main_menu(reporter);
+        }
+        Scanner input = new Scanner(System.in);
+        System.out.println("Which Auction house do you wish to add the item to?");
+        int num = 1;
+        for(AuctionHouse ah: reporter.getAuctionhouses()){
+            System.out.println(num + " " + ah.getName());
+        }
+
     }
     public static void main(String[] args) {
         System.out.println("Welcome to the auction house system");
