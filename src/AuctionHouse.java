@@ -31,11 +31,6 @@ public class AuctionHouse {
     }
     public void addItem(Item new_item){this.items.add(new_item);}
 
-    private Item[] array_gen(ArrayList<Item> items){  // Private function that turns the array list into an array
-         int length = items.size();  //gets length of arraylist
-        return this.items.toArray(new Item[length]);  // returns array
-    }
-
     public Item Highestprice() {
         Item highest = null;  //prevents errors where the array is empty and cannot return
         double max = 0;
