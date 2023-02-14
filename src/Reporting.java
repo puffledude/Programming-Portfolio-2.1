@@ -19,11 +19,6 @@ public class Reporting {
         Auctionhouses = auctionhouses;
     }
 
-//    private AuctionHouse[] array_gen(ArrayList<AuctionHouse> list){
-//        int length = list.size();
-//        return list.toArray(new AuctionHouse[length]);
-//    }
-
     public void addAuctionHouse(AuctionHouse Ah){
         this.Auctionhouses.add(Ah);
     }
