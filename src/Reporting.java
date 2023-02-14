@@ -1,6 +1,7 @@
 package src;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 
 public class Reporting {
 
@@ -18,10 +19,10 @@ public class Reporting {
         Auctionhouses = auctionhouses;
     }
 
-    private AuctionHouse[] array_gen(ArrayList<AuctionHouse> list){
-        int length = list.size();
-        return list.toArray(new AuctionHouse[length]);
-    }
+//    private AuctionHouse[] array_gen(ArrayList<AuctionHouse> list){
+//        int length = list.size();
+//        return list.toArray(new AuctionHouse[length]);
+//    }
 
     public void addAuctionHouse(AuctionHouse Ah){
         this.Auctionhouses.add(Ah);
@@ -29,10 +30,9 @@ public class Reporting {
 
     public Item Highestrecorded(){
         int length = Auctionhouses.size();
-        AuctionHouse[]  list =  array_gen(Auctionhouses);
         Item[] high_list = new Item[length];
         int num =0;
-        for (AuctionHouse Ah: list){
+        for (AuctionHouse Ah: Auctionhouses){
             Item high = Ah.Highestprice();
             high_list[num] = high;
             num+=1;
@@ -46,14 +46,24 @@ public class Reporting {
         return  Highest;
     }
     public AuctionHouse HighestAuctionhouse(int year){
-        AuctionHouse[] array = array_gen(Auctionhouses);
-        AuctionHouse highest = array[0];
-        for (AuctionHouse ah: array){
+        AuctionHouse highest = Auctionhouses.get(0);
+        for (AuctionHouse ah: Auctionhouses){
             if (ah.Averageprice(year)> highest.Averageprice(year)){
                 highest = ah;
             }
         }
         return highest;
     }
+//    public Item[] Greaterthanlist(double amount){
+//        AuctionHouse[] array = array_gen(Auctionhouses);
+//        ArrayList<Item> items = new ArrayList<>();
+//        for (AuctionHouse ah: array){
+//            Item[] per_ah = ah.Pricelist(amount);
+//            items.addAll(Arrays.asList(per_ah));
+//        }
+//
+//
+//
+//    }
 
 }
