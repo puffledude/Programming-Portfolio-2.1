@@ -1,4 +1,5 @@
 package src;
+import java.util.InvalidPropertiesFormatException;
 import java.util.Objects;
 import java.util.Scanner;
 public class ReportingIO {
@@ -10,11 +11,11 @@ public class ReportingIO {
         System.out.println("4: Exit");
         Scanner input = new Scanner(System.in);
         System.out.println("Enter choice 1, 2,3 or 4");
-        String get = input.nextLine();
-        if (Objects.equals(get, "1")){
+        int get = Integer.parseInt(input.nextLine());
+        if (Objects.equals(get, 1)){
             new_auction_house(reporter);
         }
-        else if (Objects.equals(get,"2")){
+        else if (Objects.equals(get,2)){
 
         }
     }
@@ -29,6 +30,27 @@ public class ReportingIO {
         main_menu(reporter);
     }
 
+    private static double item_price_get(){
+        System.out.println("How much did the item sell for?");
+        Scanner input = new Scanner(System.in);
+        double price = Double.parseDouble(input.next());
+        return price;
+    }
+
+    private static int item_year_get(){
+        System.out.println("Enter the year the item was sold");
+        Scanner input = new Scanner(System.in);
+        int year = Integer.parseInt(input.nextLine());
+        return year;
+    }
+
+    private static String item_type_get(){
+        System.out.println("What type was the item, it can either be a Painting, Sculpture or Furniture");
+        Scanner input = new Scanner(System.in);
+        String result = input.nextLine();
+        return  result;
+    }
+
     public static void new_item(Reporting reporter){
         if (reporter.getAuctionhouses().size()==0){
             System.out.println("No auction houses in system. At least one is needed to " +
@@ -40,7 +62,43 @@ public class ReportingIO {
         int num = 1;
         for(AuctionHouse ah: reporter.getAuctionhouses()){
             System.out.println(num + " " + ah.getName());
+            num+=1;
         }
+        int result = Integer.parseInt(input.nextLine());
+        AuctionHouse chosen = reporter.getAuctionhouses().get(num-1);
+        System.out.println("Enter lot number");
+        String lot = input.next();
+        System.out.println("Enter buyer");
+        String buyer = input.next();
+        double price;
+        try{
+            price = item_price_get();
+        }
+        catch (NumberFormatException ex){
+            System.out.println("Invalid input");
+            price = item_price_get();
+        }
+
+//        System.out.println("How much did the item sell for?");
+//        double price = Double.parseDouble(input.next());
+        int year;
+        try {
+            year = item_year_get();
+        }
+        catch (NumberFormatException ex){
+            System.out.println("Invalid input");
+            year = item_year_get();
+        }
+        String type;
+        try {
+             type = item_type_get();
+        }
+        catch (IllegalArgumentException ex){
+            System.out.println("Invalid input, must be Painting, Sculpture or Furniture");
+            type = item_type_get();
+        }
+        Item new_item = new Item(lot,buyer,price,year,type);
+        chosen.addItem(new_item);
 
     }
     public static void main(String[] args) {
