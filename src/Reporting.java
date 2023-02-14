@@ -49,16 +49,12 @@ public class Reporting {
         }
         return highest;
     }
-//    public Item[] Greaterthanlist(double amount){
-//        AuctionHouse[] array = array_gen(Auctionhouses);
-//        ArrayList<Item> items = new ArrayList<>();
-//        for (AuctionHouse ah: array){
-//            Item[] per_ah = ah.Pricelist(amount);
-//            items.addAll(Arrays.asList(per_ah));
-//        }
-//
-//
-//
-//    }
+    public ArrayList<Item> Greaterthanlist(double amount){
+        ArrayList<Item> items = new ArrayList<>();
+        for (AuctionHouse ah: Auctionhouses){
+            items.addAll(ah.Pricelist(amount));
+        }
+        return items;
+    }
 
 }
