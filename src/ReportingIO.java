@@ -7,18 +7,23 @@ public class ReportingIO {
         System.out.println("1: Create a new Auction House");
         System.out.println("2: Enter Item data");
         System.out.println("3: Get reporting statistics");
+        System.out.println("4: Exit");
         Scanner input = new Scanner(System.in);
-        System.out.println("Enter choice 1, 2 or 3");
+        System.out.println("Enter choice 1, 2,3 or 4");
         String get = input.nextLine();
         if (Objects.equals(get, "1")){
-
+            new_auction_house(reporter);
         }
     }
 
     public static void new_auction_house(Reporting reporter){
         Scanner input = new Scanner(System.in);
         System.out.println("Enter the name of the new Auction house");
-
+        String answer = input.nextLine();
+        AuctionHouse new_ah = new AuctionHouse(answer);
+        reporter.addAuctionHouse(new_ah);
+        System.out.println("Auction house added");
+        main_menu(reporter);
     }
     public static void main(String[] args) {
         System.out.println("Welcome to the auction house system");
