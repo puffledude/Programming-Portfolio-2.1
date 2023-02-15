@@ -131,7 +131,7 @@ public class ReportingIO {
     }
     public static void sub_menu(Reporting reporter){
         System.out.println("Which statistic would you like to see?");
-        System.out.println("1: The largest average price for a given year");
+        System.out.println("1: The auction house with the highest average price for a given year");
         System.out.println("2: The highest price item ever recorded");
         System.out.println("3: All items above a given price ever sold");
         System.out.println("4: Return to main menu");
