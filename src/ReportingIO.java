@@ -166,7 +166,11 @@ public class ReportingIO {
         }
     }
 
-
+    public static void average_price(int year, Reporting reporter){
+        AuctionHouse result = reporter.HighestAuctionhouse(year);
+        System.out.println(result);
+        sub_menu(reporter);
+    }
 
     public static void exit(){
         System.out.println("Thank you for using the system.");
