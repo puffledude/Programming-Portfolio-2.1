@@ -129,6 +129,25 @@ public class ReportingIO {
         reporter.replaceAuctionhouse(chosen,result-1);
         main_menu(reporter);
     }
+    public static void sub_menu(Reporting reporter){
+        System.out.println("Which statistic would you like to see?");
+        System.out.println("1: The largest average price for a given year");
+        System.out.println("2: The highest price item ever recorded");
+        System.out.println("3: All items above a given price ever sold");
+        System.out.println("4: Return to main menu");
+        Scanner input = new Scanner(System.in);
+        System.out.println("Enter choice 1,2,3 or 4");
+        int get = 0;
+        try{
+            get = Integer.parseInt(input.nextLine());
+        }
+        catch (NumberFormatException ex){
+            System.out.println("Invalid input");
+            sub_menu(reporter);
+        }
+    }
+
+
 
     public static void exit(){
         System.out.println("Thank you for using the system.");
