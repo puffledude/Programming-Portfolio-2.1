@@ -76,7 +76,13 @@ public class AuctionHouse {
         return price_list;
     }
 
-
+    @Override
+    public String toString() {
+        return "AuctionHouse{" +
+                "name='" + name + '\'' +
+                ", items=" + items +
+                '}';
+    }
 }
 
 
