@@ -18,6 +18,18 @@ public class ReportingIO {
         else if (Objects.equals(get,2)){
             new_item(reporter);
         }
+//        else if (Objects.equals(get,3)){
+//
+//        }
+
+        else if (Objects.equals(get,4)){
+            exit();
+        }
+        else {
+            System.out.println("Invalid input");
+            main_menu(reporter);
+        }
+
     }
 
     public static void new_auction_house(Reporting reporter){
@@ -108,8 +120,12 @@ public class ReportingIO {
         chosen.addItem(new_item);
         reporter.replaceAuctionhouse(chosen,result-1);
         main_menu(reporter);
-
     }
+
+    public static void exit(){
+        System.out.println("Thank you for using the system.");
+    }
+
     public static void main(String[] args) {
         System.out.println("Welcome to the auction house system");
         Reporting reporter = new Reporting();
