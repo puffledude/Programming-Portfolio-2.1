@@ -130,6 +130,10 @@ public class ReportingIO {
         main_menu(reporter);
     }
     public static void sub_menu(Reporting reporter){
+        if (reporter.getAuctionhouses().size() == 0){
+            System.out.println("No auction houses to access");
+            main_menu(reporter);
+        }
         System.out.println("Which statistic would you like to see?");
         System.out.println("1: The auction house with the highest average price for a given year");
         System.out.println("2: The highest price item ever recorded");
