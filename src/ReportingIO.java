@@ -11,7 +11,15 @@ public class ReportingIO {
         System.out.println("4: Exit");
         Scanner input = new Scanner(System.in);
         System.out.println("Enter choice 1, 2,3 or 4");
-        int get = Integer.parseInt(input.nextLine());
+        int get = 0;
+        try{
+            get = Integer.parseInt(input.nextLine());
+        }
+        catch (NumberFormatException ex){
+            System.out.println("Invalid input");
+            main_menu(reporter);
+        }
+
         if (Objects.equals(get, 1)){
             new_auction_house(reporter);
         }
