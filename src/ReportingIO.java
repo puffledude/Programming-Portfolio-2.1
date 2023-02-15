@@ -146,16 +146,7 @@ public class ReportingIO {
             sub_menu(reporter);
         }
         if (Objects.equals(get, 1)){
-            System.out.println("Which year would you like to view?");
-            int year = 0;
-            try{
-                year = Integer.parseInt(input.next());
-            }
-            catch (NumberFormatException ex){
-                System.out.println("invalid input");
-                sub_menu(reporter);
-            }
-            average_price(year, reporter);
+            average_price(reporter);
         }
 //        }
 //        else if (Objects.equals(get,2)){
@@ -174,7 +165,17 @@ public class ReportingIO {
         }
     }
 
-    public static void average_price(int year, Reporting reporter){
+    public static void average_price(Reporting reporter){
+        System.out.println("Which year would you like to view?");
+        int year = 0;
+        Scanner input = new Scanner(System.in);
+        try{
+            year = Integer.parseInt(input.nextLine());
+        }
+        catch (NumberFormatException ex){
+            System.out.println("invalid input");
+            sub_menu(reporter);
+        }
         AuctionHouse result = reporter.HighestAuctionhouse(year);
         System.out.println(result);
         sub_menu(reporter);
