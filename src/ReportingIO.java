@@ -107,7 +107,7 @@ public class ReportingIO {
         Item new_item = new Item(lot,buyer,price,year,type);
         chosen.addItem(new_item);
         reporter.replaceAuctionhouse(chosen,result-1);
-
+        main_menu(reporter);
 
     }
     public static void main(String[] args) {
