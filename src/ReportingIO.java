@@ -146,8 +146,16 @@ public class ReportingIO {
             sub_menu(reporter);
         }
         if (Objects.equals(get, 1)){
-
-
+            System.out.println("Which year would you like to view?");
+            int year = 0;
+            try{
+                year = Integer.parseInt(input.next());
+            }
+            catch (NumberFormatException ex){
+                System.out.println("invalid input");
+                sub_menu(reporter);
+            }
+            average_price(year, reporter);
         }
 //        }
 //        else if (Objects.equals(get,2)){
