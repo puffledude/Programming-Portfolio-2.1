@@ -26,9 +26,9 @@ public class ReportingIO {
         else if (Objects.equals(get,2)){
             new_item(reporter);
         }
-//        else if (Objects.equals(get,3)){
-//
-//        }
+        else if (Objects.equals(get,3)){
+            sub_menu(reporter);
+        }
 
         else if (Objects.equals(get,4)){
             exit();
