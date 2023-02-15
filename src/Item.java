@@ -46,6 +46,7 @@ public class Item {
     }
 
     public void setYear(int year) {
+
         this.year = year;
     }
 
@@ -57,7 +58,7 @@ public class Item {
         String[] valid = {"Sculpture", "Painting", "Furniture"};
         boolean correct = false;
         for (String element: valid){
-            if (element == type){
+            if (element.equals(type)){
                 correct = true;
             }
         }
