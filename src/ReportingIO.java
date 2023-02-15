@@ -145,6 +145,25 @@ public class ReportingIO {
             System.out.println("Invalid input");
             sub_menu(reporter);
         }
+        if (Objects.equals(get, 1)){
+
+
+        }
+//        }
+//        else if (Objects.equals(get,2)){
+//            new_item(reporter);
+//        }
+//        else if (Objects.equals(get,3)){
+//
+//        }
+
+        else if (Objects.equals(get,4)){
+            main_menu(reporter);
+        }
+        else {
+            System.out.println("Invalid input");
+            main_menu(reporter);
+        }
     }
 
 
