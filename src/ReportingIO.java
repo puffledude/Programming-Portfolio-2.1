@@ -115,7 +115,15 @@ public class ReportingIO {
             System.out.println(num + " " + ah.getName());
             num+=1;
         }
-        int result = Integer.parseInt(input.nextLine());
+        int result = 0;
+        try{
+            result = Integer.parseInt(input.nextLine());
+        }
+        catch (NumberFormatException ex){
+            System.out.println("Invalid input");
+            main_menu(reporter);
+        }
+
         AuctionHouse chosen = reporter.getAuctionhouses().get(result-1);
         System.out.println("Enter lot number");
         String lot = input.next();
@@ -190,6 +198,18 @@ public class ReportingIO {
         }
         System.out.println(result);
         sub_menu(reporter);
+    }
+
+    public static void highest_ever(Reporting reporter){
+        Item highest = null;
+        try {
+            highest = reporter.Highestrecorded();
+        }
+        catch (IndexOutOfBoundsException ex){
+            System.out.println("No items in any auction houses.");
+            sub_menu(reporter);
+        }
+
     }
 
     public static void exit(){
