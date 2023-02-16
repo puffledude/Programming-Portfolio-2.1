@@ -16,6 +16,18 @@ public class testing {
 
     AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
 
+    public static boolean item_test_lot_get(){
+        boolean truth = false;
+        if (i1.getLot() == "90182"){
+            truth = true;
+        }
+        return truth;
+    }
+
+
+
+
+
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
         new_inn.addItem(i1);
