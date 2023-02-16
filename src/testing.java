@@ -61,10 +61,7 @@ public class testing {
         new_inn.addItem(i1);
         new_inn.addItem(i2);
         Item highest = new_inn.Highestprice();
-        boolean truth = false;
-        if (highest.equals(i2)){
-            truth = true;
-        }
+        boolean truth = highest.equals(i2);
         return truth;
     }
 
