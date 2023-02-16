@@ -210,6 +210,7 @@ public class ReportingIO {
         }
         assert highest != null;
         System.out.println(highest);
+        sub_menu(reporter);
     }
 
     public static void exit(){
