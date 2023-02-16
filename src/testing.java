@@ -54,6 +54,16 @@ public class testing {
         return truth;
     }
 
+    public static boolean item_test_price_set(){
+            boolean truth = false;
+            Item i5 = new Item("654654", "Mr Stevens",
+                    450, 2012, "Painting");
+            i5.setPrice(400);
+            if (Objects.equals(i5.getPrice(), 400)) {
+                truth = true;
+            }
+            return truth;
+    }
 
 
     public static boolean price_test(){
@@ -157,6 +167,7 @@ public class testing {
         System.out.println(item_test_lot_set());
         System.out.println(item_test_buyer_get());
         System.out.println(item_test_buyer_set());
+        System.out.println(item_test_price_set());
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
