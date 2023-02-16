@@ -24,6 +24,13 @@ public class testing {
         return truth;
     }
 
+    public static boolean item_test_buyer_get(){
+        boolean truth = false;
+        if (i1.getBuyer() == "Mr Stevens"){
+            truth = true;
+        }
+        return truth;
+    }
 
 
 
