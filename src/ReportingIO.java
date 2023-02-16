@@ -213,6 +213,18 @@ public class ReportingIO {
         sub_menu(reporter);
     }
 
+    public static void greater_than(Reporting reporter){
+        int amount = 0;
+        Scanner input = new Scanner(System.in);
+        try{
+            amount = Integer.parseInt(input.nextLine());
+        }
+        catch (NumberFormatException ex){
+            System.out.println("Invalid input");
+        }
+        System.out.println(reporter.Greaterthanlist(amount));
+    }
+
     public static void exit(){
         System.out.println("Thank you for using the system.");
     }
