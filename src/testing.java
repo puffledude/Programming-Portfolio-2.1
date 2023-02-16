@@ -69,12 +69,6 @@ public class testing {
     }
 
     public static boolean average_test(){
-//        Item i1 = new Item("90182","Mr Stevens",
-//                450,2012,"Wardrobe" );
-//        Item i2 = new Item("435354", "Mrs Louis",600,
-//                2019,"Table");
-//        Item i3 = new Item("435354", "Mrs Louis", 400,2019,"Sculpture");
-//        AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
         AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
