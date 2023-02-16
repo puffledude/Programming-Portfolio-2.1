@@ -66,11 +66,10 @@ public class AuctionHouse {
     }
     public ArrayList<Item> Pricelist(double amount){
         ArrayList<Item> price_list = new ArrayList<>();
-        int num = 0;
         for (Item item: items){
             if (item.getPrice() > amount){
                 price_list.add(item);
-                num+=1;
+
             }
         }
         return price_list;
