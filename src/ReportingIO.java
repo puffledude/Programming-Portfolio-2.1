@@ -160,10 +160,9 @@ public class ReportingIO {
         if (Objects.equals(get, 1)){
             average_price(reporter);
         }
-//        }
-//        else if (Objects.equals(get,2)){
-//            new_item(reporter);
-//        }
+        else if (Objects.equals(get,2)){
+            highest_ever(reporter);
+        }
 //        else if (Objects.equals(get,3)){
 //
 //        }
