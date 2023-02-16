@@ -172,7 +172,7 @@ public class ReportingIO {
         }
         else {
             System.out.println("Invalid input");
-            main_menu(reporter);
+            sub_menu(reporter);
         }
     }
 
