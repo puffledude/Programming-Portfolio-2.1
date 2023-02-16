@@ -87,7 +87,7 @@ public class testing {
         Item i5 = new Item("654654", "Mr Stevens",
                 450, 2012, "Painting");
         i5.setYear(2021);
-        if (i5.getPrice() == 2021) {
+        if (i5.getYear() == 2021) {
             truth = true;
         }
         return truth;
@@ -187,6 +187,8 @@ public class testing {
         System.out.println(item_test_buyer_set());
         System.out.println(item_test_price_get());
         System.out.println(item_test_price_set());
+        System.out.println(item_test_year_get());
+        System.out.println(item_test_year_set());
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
