@@ -54,6 +54,15 @@ public class testing {
         return truth;
     }
 
+    public static boolean item_test_price_get(){
+        boolean truth = false;
+        if (i1.getPrice() == 450){
+            truth = true;
+        }
+        return truth;
+
+    }
+
     public static boolean item_test_price_set(){
             boolean truth = false;
             Item i5 = new Item("654654", "Mr Stevens",
