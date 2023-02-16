@@ -49,7 +49,7 @@ public class AuctionHouse {
             average = 0;
         }
         else{
-            int total = 0; // total price of all items from a year
+            double total = 0; // total price of all items from a year
             int num = 0;  // number of elements
             for (Item item: items){ // for each element in the array, if an item was sold in the year given, it's price
                 // is added to the total and num goes up by one
