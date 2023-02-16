@@ -59,7 +59,7 @@ public class testing {
             Item i5 = new Item("654654", "Mr Stevens",
                     450, 2012, "Painting");
             i5.setPrice(400);
-            if (Objects.equals(i5.getPrice(), 400)) {
+            if (i5.getPrice() == 400) {
                 truth = true;
             }
             return truth;
@@ -71,8 +71,7 @@ public class testing {
         new_inn.addItem(i1);
         new_inn.addItem(i2);
         Item highest = new_inn.Highestprice();
-        boolean truth = highest.equals(i2);
-        return truth;
+        return highest.equals(i2);
     }
 
     public static boolean average_test(){
@@ -99,10 +98,7 @@ public class testing {
 //        test_list[0] = i1;
 //        test_list[1] = i2;
         ArrayList<Item> result = new_inn.Pricelist(400);
-        boolean truth = false;
-        if (result.equals(test)){
-            truth = true;
-        }
+        boolean truth = result.equals(test);
         return truth;
     }
 
@@ -116,10 +112,7 @@ public class testing {
         reporter.addAuctionHouse(new_inn);
         reporter.addAuctionHouse(old_time);
         Item result = reporter.Highestrecorded();
-        boolean truth = false;
-        if (result.equals(i2)){
-            truth = true;
-        }
+        boolean truth = result.equals(i2);
         return truth;
     }
 
@@ -133,10 +126,7 @@ public class testing {
         old_time.addItem(i4);
         reporter.addAuctionHouse(new_inn);
         reporter.addAuctionHouse(old_time);
-        boolean truth = false;
-        if (reporter.HighestAuctionhouse(2019).equals(new_inn)){
-            truth = true;
-        }
+        boolean truth = reporter.HighestAuctionhouse(2019).equals(new_inn);
         return truth;
     }
 
@@ -167,6 +157,7 @@ public class testing {
         System.out.println(item_test_lot_set());
         System.out.println(item_test_buyer_get());
         System.out.println(item_test_buyer_set());
+        System.out.println(item_test_price_get());
         System.out.println(item_test_price_set());
         System.out.println(price_test());
         System.out.println(average_test());
