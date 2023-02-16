@@ -180,7 +180,14 @@ public class ReportingIO {
             System.out.println("invalid input");
             sub_menu(reporter);
         }
-        AuctionHouse result = reporter.HighestAuctionhouse(year);
+        AuctionHouse result = null;
+        try{
+            result = reporter.HighestAuctionhouse(year);
+        }
+        catch (IndexOutOfBoundsException ex){
+            System.out.println("No items sold in that year");
+            sub_menu(reporter);
+        }
         System.out.println(result);
         sub_menu(reporter);
     }
