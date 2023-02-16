@@ -82,6 +82,17 @@ public class testing {
         return truth;
     }
 
+    public static boolean item_test_year_set(){
+        boolean truth = false;
+        Item i5 = new Item("654654", "Mr Stevens",
+                450, 2012, "Painting");
+        i5.setYear(2021);
+        if (i5.getPrice() == 2021) {
+            truth = true;
+        }
+        return truth;
+    }
+
 
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
