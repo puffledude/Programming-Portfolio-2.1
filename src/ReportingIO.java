@@ -208,7 +208,8 @@ public class ReportingIO {
             System.out.println("No items in any auction houses.");
             sub_menu(reporter);
         }
-
+        assert highest != null;
+        System.out.println(highest.toString());
     }
 
     public static void exit(){
