@@ -214,6 +214,7 @@ public class ReportingIO {
     }
 
     public static void greater_than(Reporting reporter){
+        System.out.println("What is the minimum price for the search?");
         int amount = 0;
         Scanner input = new Scanner(System.in);
         try{
