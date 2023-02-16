@@ -74,6 +74,14 @@ public class testing {
             return truth;
     }
 
+    public static boolean item_test_year_get(){
+        boolean truth = false;
+        if (i1.getYear() == 2012){
+            truth = true;
+        }
+        return truth;
+    }
+
 
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
