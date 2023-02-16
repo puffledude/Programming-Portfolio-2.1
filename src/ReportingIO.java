@@ -163,9 +163,9 @@ public class ReportingIO {
         else if (Objects.equals(get,2)){
             highest_ever(reporter);
         }
-//        else if (Objects.equals(get,3)){
-//
-//        }
+        else if (Objects.equals(get,3)){
+            greater_than(reporter);
+        }
 
         else if (Objects.equals(get,4)){
             main_menu(reporter);
