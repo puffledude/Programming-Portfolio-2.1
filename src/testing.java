@@ -4,6 +4,7 @@ import src.Reporting;
 
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Objects;
 
 public class testing {
     static Item i1 = new Item("90182","Mr Stevens",
@@ -18,7 +19,18 @@ public class testing {
 
     public static boolean item_test_lot_get(){
         boolean truth = false;
-        if (i1.getLot() == "90182"){
+        if (Objects.equals(i1.getLot(), "90182")){
+            truth = true;
+        }
+        return truth;
+    }
+
+    public static boolean item_test_lot_set() {
+        boolean truth = false;
+        Item i5 = new Item("654654", "Mr Stevens",
+                450, 2012, "Painting");
+        i5.setLot("12345");
+        if (Objects.equals(i5.getLot(), "12345")) {
             truth = true;
         }
         return truth;
@@ -39,7 +51,6 @@ public class testing {
         AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
-        System.out.println(i1.getType());
         Item highest = new_inn.Highestprice();
         boolean truth = false;
         if (highest.equals(i2)){
@@ -142,6 +153,9 @@ public class testing {
     }
 
     public static void main(String[] args) {
+        System.out.println(item_test_lot_get());
+        System.out.println(item_test_lot_set());
+        System.out.println(item_test_buyer_get());
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
