@@ -209,7 +209,7 @@ public class ReportingIO {
             sub_menu(reporter);
         }
         assert highest != null;
-        System.out.println(highest.toString());
+        System.out.println(highest);
     }
 
     public static void exit(){
