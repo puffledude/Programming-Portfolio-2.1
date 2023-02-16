@@ -43,7 +43,16 @@ public class testing {
         }
         return truth;
     }
-
+    public static boolean item_test_buyer_set() {
+        boolean truth = false;
+        Item i5 = new Item("654654", "Mr Stevens",
+                450, 2012, "Painting");
+        i5.setLot("12345");
+        if (Objects.equals(i5.getLot(), "12345")) {
+            truth = true;
+        }
+        return truth;
+    }
 
 
 
@@ -156,6 +165,7 @@ public class testing {
         System.out.println(item_test_lot_get());
         System.out.println(item_test_lot_set());
         System.out.println(item_test_buyer_get());
+        System.out.println(item_test_buyer_set());
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
