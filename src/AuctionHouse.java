@@ -67,7 +67,6 @@ public class AuctionHouse {
         for (Item item: items){
             if (item.getPrice() > amount){
                 price_list.add(item);
-
             }
         }
         return price_list;
