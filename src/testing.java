@@ -16,11 +16,7 @@ public class testing {
     static Item i4 = new Item("4348378", "Mr Griffin", 700, 2019, "Painting");
 
     public static boolean item_test_lot_get() {
-        boolean truth = false;
-        if (Objects.equals(i1.getLot(), "90182")) {
-            truth = true;
-        }
-        return truth;
+        return Objects.equals(i1.getLot(), "90182");
     }
 
     public static boolean item_test_lot_set() {
@@ -35,11 +31,7 @@ public class testing {
     }
 
     public static boolean item_test_buyer_get() {
-        boolean truth = false;
-        if (i1.getBuyer() == "Mr Stevens") {
-            truth = true;
-        }
-        return truth;
+        return Objects.equals(i1.getBuyer(), "Mr Stevens");
     }
 
     public static boolean item_test_buyer_set() {
@@ -74,11 +66,7 @@ public class testing {
     }
 
     public static boolean item_test_year_get() {
-        boolean truth = false;
-        if (i1.getYear() == 2012) {
-            truth = true;
-        }
-        return truth;
+        return i1.getYear() == 2012;
     }
 
     public static boolean item_test_year_set() {
@@ -148,12 +136,8 @@ public class testing {
         ArrayList<Item> test = new ArrayList<>();
         test.add(i1);
         test.add(i2);
-//        Item[] test_list = new Item[2];
-//        test_list[0] = i1;
-//        test_list[1] = i2;
         ArrayList<Item> result = new_inn.Pricelist(400);
-        boolean truth = result.equals(test);
-        return truth;
+        return result.equals(test);
     }
 
     public static boolean All_time_highest(){
@@ -166,8 +150,7 @@ public class testing {
         reporter.addAuctionHouse(new_inn);
         reporter.addAuctionHouse(old_time);
         Item result = reporter.Highestrecorded();
-        boolean truth = result.equals(i2);
-        return truth;
+        return result.equals(i2);
     }
 
     public static boolean Highauctiontest(){
@@ -180,8 +163,7 @@ public class testing {
         old_time.addItem(i4);
         reporter.addAuctionHouse(new_inn);
         reporter.addAuctionHouse(old_time);
-        boolean truth = reporter.HighestAuctionhouse(2019).equals(new_inn);
-        return truth;
+        return reporter.HighestAuctionhouse(2019).equals(new_inn);
     }
 
     public static boolean Greateralltest(){
