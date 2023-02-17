@@ -110,7 +110,7 @@ public class testing {
 
     public static boolean ah_name_get(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
-
+        return Objects.equals(new_inn.getName(), "New Inn Auction-house");
     }
 
 
