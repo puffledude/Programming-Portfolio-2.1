@@ -93,6 +93,9 @@ public class testing {
         return truth;
     }
 
+    public static boolean item_test_type_get() {
+        return Objects.equals(i1.getType(), "Painting");
+        }
 
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
