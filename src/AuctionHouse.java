@@ -24,8 +24,6 @@ public class AuctionHouse {
     public Item getItem(int index){
         return items.get(index);
     } // Returns an individual item
-    public void setItem(Item item, int index){items.set(index, item);} // sets an individual item at thegiven index
-    public void remItem(int index){items.remove(index);} // Removes an item from the list at the given index
     public void setItems(ArrayList<Item> items) { // Sets Arraylist
         this.items = items;
     }
