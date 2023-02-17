@@ -214,22 +214,22 @@ public class testing {
 
     public static void main(String[] args) {
         System.out.println("Item tests");
-        System.out.println(item_test_lot_get());
-        System.out.println(item_test_lot_set());
-        System.out.println(item_test_buyer_get());
-        System.out.println(item_test_buyer_set());
-        System.out.println(item_test_price_get());
-        System.out.println(item_test_price_set());
-        System.out.println(item_test_year_get());
-        System.out.println(item_test_year_set());
-        System.out.println(item_test_type_get());
-        System.out.println(item_test_type_set_true());
-        System.out.println(item_test_set_false());
+        System.out.println("Lot getter: "+item_test_lot_get());
+        System.out.println("Lot setter: "+item_test_lot_set());
+        System.out.println("Buyer getter: "+item_test_buyer_get());
+        System.out.println("Buyer setter: "+item_test_buyer_set());
+        System.out.println("Price getter: "+item_test_price_get());
+        System.out.println("Price setter: "+item_test_price_set());
+        System.out.println("Year getter: "+item_test_year_get());
+        System.out.println("Year setter: "+item_test_year_set());
+        System.out.println("Type getter: "+item_test_type_get());
+        System.out.println("Type when input is correct: "+item_test_type_set_true());
+        System.out.println("Type when input is incorrect: "+item_test_set_false());
         System.out.println("Auction house tests");
-        System.out.println(ah_test_name_get());
-        System.out.println(ah_test_name_set());
-        System.out.println(ah_test_items_get());
-        System.out.println(ah_test_items_get());
+        System.out.println("Name getter: "+ah_test_name_get());
+        System.out.println("Name setter: "+ah_test_name_set());
+        System.out.println("Item getter: "+ah_test_items_get());
+        System.out.println("Item setter: "+ah_test_items_set());
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
