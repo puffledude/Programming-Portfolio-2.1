@@ -3,7 +3,7 @@ import java.util.ArrayList;
 import java.util.Objects;
 import java.util.Scanner;
 public class ReportingIO {
-    public static void main_menu(Reporting reporter){
+    public static void main_menu(Reporting reporter){  // Main menu for users.
         System.out.println("What would you like to do?");
         System.out.println("1: Create a new Auction House");
         System.out.println("2: Enter Item data");
@@ -11,16 +11,16 @@ public class ReportingIO {
         System.out.println("4: Exit");
         Scanner input = new Scanner(System.in);
         System.out.println("Enter choice 1, 2,3 or 4");
-        int get = 0;
+        int get = 0;  // Initialises get
         try{
-            get = Integer.parseInt(input.nextLine());
+            get = Integer.parseInt(input.nextLine());  // If a valid input, move along
         }
         catch (NumberFormatException ex){
             System.out.println("Invalid input");
-            main_menu(reporter);
+            main_menu(reporter);  // Loop back to main menu
         }
 
-        if (Objects.equals(get, 1)){
+        if (Objects.equals(get, 1)){  // Depending on the input, a different choice can occur.
             new_auction_house(reporter);
         }
         else if (Objects.equals(get,2)){
@@ -40,7 +40,7 @@ public class ReportingIO {
 
     }
 
-    public static void new_auction_house(Reporting reporter){
+    public static void new_auction_house(Reporting reporter){  // Makes a new Auction-house
         Scanner input = new Scanner(System.in);
         System.out.println("Enter the name of the new Auction house");
         String answer = input.nextLine();
