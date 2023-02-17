@@ -97,16 +97,30 @@ public class testing {
     public static boolean item_test_type_get() {
         return Objects.equals(i1.getType(), "Painting");
     }
+
     public static boolean item_test_type_set_true() {
-            boolean truth = false;
-            Item i5 = new Item("654654", "Mr Stevens",
-                    450, 2012, "Painting");
-            i5.setType("Sculpture");
-            if (Objects.equals(i5.getType(), "Sculpture")) {
-                truth = true;
-            }
-            return truth;
+        boolean truth = false;
+        Item i5 = new Item("654654", "Mr Stevens",
+                450, 2012, "Painting");
+        i5.setType("Sculpture");
+        if (Objects.equals(i5.getType(), "Sculpture")) {
+            truth = true;
         }
+        return truth;
+    }
+    public static boolean item_test_set_false(){
+        boolean truth = false;
+        Item i5 = new Item("654654", "Mr Stevens",
+                450, 2012, "Painting");
+        try{
+            i5.setType("Panting");
+        }
+        catch (IllegalArgumentException ex){
+            truth = true;
+        }
+
+        return truth;
+    }
 
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
