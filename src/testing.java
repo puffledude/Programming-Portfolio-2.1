@@ -131,6 +131,13 @@ public class testing {
         return Objects.equals(new_inn.getItems(), test);
     }
 
+    public static boolean ah_test_add_item(){
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
+        new_inn.addItem(i1);
+        ArrayList<Item> test = new ArrayList<>();
+        test.add(i1);
+        return Objects.equals(new_inn.getItems(), test);
+    }
 
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
