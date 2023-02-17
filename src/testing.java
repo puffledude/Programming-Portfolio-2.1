@@ -209,6 +209,7 @@ public class testing {
     }
 
     public static void main(String[] args) {
+        System.out.println("Item tests");
         System.out.println(item_test_lot_get());
         System.out.println(item_test_lot_set());
         System.out.println(item_test_buyer_get());
@@ -220,9 +221,11 @@ public class testing {
         System.out.println(item_test_type_get());
         System.out.println(item_test_type_set_true());
         System.out.println(item_test_set_false());
+        System.out.println("Auction house tests");
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
+        System.out.println("Reporting tests");
         System.out.println(All_time_highest());
         System.out.println(Highauctiontest());
         System.out.println(Greateralltest());
