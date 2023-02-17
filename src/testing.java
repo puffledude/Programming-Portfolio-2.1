@@ -246,9 +246,9 @@ public class testing {
         System.out.println("Item setter: "+ah_test_items_set());
         System.out.println("Adding items: "+ ah_test_add_item());
         System.out.println("Get an individual item: "+ ah_test_get_item());
-        System.out.println(price_test());
-        System.out.println(average_test());
-        System.out.println(list_test());
+        System.out.println("Get highest item from an Auction-house: "+price_test());
+        System.out.println("Get the average price of a year from an Auction-house: "+average_test());
+        System.out.println("Get the list of all items in an Auction-house higher than a given price: "+list_test());
         System.out.println("Reporting tests");
         System.out.println(All_time_highest());
         System.out.println(Highauctiontest());
