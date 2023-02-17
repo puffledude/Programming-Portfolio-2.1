@@ -108,8 +108,14 @@ public class testing {
         return truth;
     }
 
+    public static boolean ah_name_get(){
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
+
+    }
+
+
     public static boolean price_test(){
-        AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
         Item highest = new_inn.Highestprice();
@@ -117,7 +123,7 @@ public class testing {
     }
 
     public static boolean average_test(){
-        AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
         new_inn.addItem(i3);
@@ -129,7 +135,7 @@ public class testing {
         return truth;
     }
     public static boolean list_test(){
-        AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
         new_inn.addItem(i3);
@@ -142,10 +148,10 @@ public class testing {
 
     public static boolean All_time_highest(){
         Reporting reporter = new Reporting();
-        AuctionHouse new_inn = new AuctionHouse("New Inn Auction house");
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
-        AuctionHouse old_time = new AuctionHouse("Old Timer Auction house");
+        AuctionHouse old_time = new AuctionHouse("Old Timer Auction-house");
         old_time.addItem(i3);
         reporter.addAuctionHouse(new_inn);
         reporter.addAuctionHouse(old_time);
@@ -155,10 +161,10 @@ public class testing {
 
     public static boolean Highauctiontest(){
         Reporting reporter = new Reporting();
-        AuctionHouse new_inn = new AuctionHouse("New Inn Auction house");
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
-        AuctionHouse old_time = new AuctionHouse("Old Timer Auction house");
+        AuctionHouse old_time = new AuctionHouse("Old Timer Auction-house");
         old_time.addItem(i3);
         old_time.addItem(i4);
         reporter.addAuctionHouse(new_inn);
@@ -168,10 +174,10 @@ public class testing {
 
     public static boolean Greateralltest(){
         Reporting reporter = new Reporting();
-        AuctionHouse new_inn = new AuctionHouse("New Inn Auction house");
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
         new_inn.addItem(i1);
         new_inn.addItem(i2);
-        AuctionHouse old_time = new AuctionHouse("Old Timer Auction house");
+        AuctionHouse old_time = new AuctionHouse("Old Timer Auction-house");
         old_time.addItem(i3);
         old_time.addItem(i4);
         reporter.addAuctionHouse(new_inn);
