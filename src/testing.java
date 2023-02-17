@@ -7,19 +7,19 @@ import java.util.Arrays;
 import java.util.Objects;
 
 public class testing {
-    static Item i1 = new Item("90182","Mr Stevens",
-            450,2012,"Painting" );
-    static Item i2 = new Item("435354", "Mrs Louis",600,
-            2019,"Furniture");
+    static Item i1 = new Item("90182", "Mr Stevens",
+            450, 2012, "Painting");
+    static Item i2 = new Item("435354", "Mrs Louis", 600,
+            2019, "Furniture");
     static Item i3 = new Item("435354", "Mrs Louis", 400,
-            2019,"Sculpture");
-    static Item i4 = new Item("4348378", "Mr Griffin", 700,2019,"Painting");
+            2019, "Sculpture");
+    static Item i4 = new Item("4348378", "Mr Griffin", 700, 2019, "Painting");
 
     AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
 
-    public static boolean item_test_lot_get(){
+    public static boolean item_test_lot_get() {
         boolean truth = false;
-        if (Objects.equals(i1.getLot(), "90182")){
+        if (Objects.equals(i1.getLot(), "90182")) {
             truth = true;
         }
         return truth;
@@ -36,13 +36,14 @@ public class testing {
         return truth;
     }
 
-    public static boolean item_test_buyer_get(){
+    public static boolean item_test_buyer_get() {
         boolean truth = false;
-        if (i1.getBuyer() == "Mr Stevens"){
+        if (i1.getBuyer() == "Mr Stevens") {
             truth = true;
         }
         return truth;
     }
+
     public static boolean item_test_buyer_set() {
         boolean truth = false;
         Item i5 = new Item("654654", "Mr Stevens",
@@ -54,35 +55,35 @@ public class testing {
         return truth;
     }
 
-    public static boolean item_test_price_get(){
+    public static boolean item_test_price_get() {
         boolean truth = false;
-        if (i1.getPrice() == 450){
+        if (i1.getPrice() == 450) {
             truth = true;
         }
         return truth;
 
     }
 
-    public static boolean item_test_price_set(){
-            boolean truth = false;
-            Item i5 = new Item("654654", "Mr Stevens",
-                    450, 2012, "Painting");
-            i5.setPrice(400);
-            if (i5.getPrice() == 400) {
-                truth = true;
-            }
-            return truth;
-    }
-
-    public static boolean item_test_year_get(){
+    public static boolean item_test_price_set() {
         boolean truth = false;
-        if (i1.getYear() == 2012){
+        Item i5 = new Item("654654", "Mr Stevens",
+                450, 2012, "Painting");
+        i5.setPrice(400);
+        if (i5.getPrice() == 400) {
             truth = true;
         }
         return truth;
     }
 
-    public static boolean item_test_year_set(){
+    public static boolean item_test_year_get() {
+        boolean truth = false;
+        if (i1.getYear() == 2012) {
+            truth = true;
+        }
+        return truth;
+    }
+
+    public static boolean item_test_year_set() {
         boolean truth = false;
         Item i5 = new Item("654654", "Mr Stevens",
                 450, 2012, "Painting");
@@ -95,6 +96,16 @@ public class testing {
 
     public static boolean item_test_type_get() {
         return Objects.equals(i1.getType(), "Painting");
+    }
+    public static boolean item_test_type_set_true() {
+            boolean truth = false;
+            Item i5 = new Item("654654", "Mr Stevens",
+                    450, 2012, "Painting");
+            i5.setType("Sculpture");
+            if (Objects.equals(i5.getType(), "Sculpture")) {
+                truth = true;
+            }
+            return truth;
         }
 
     public static boolean price_test(){
