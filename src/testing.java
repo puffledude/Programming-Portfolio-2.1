@@ -15,8 +15,6 @@ public class testing {
             2019, "Sculpture");
     static Item i4 = new Item("4348378", "Mr Griffin", 700, 2019, "Painting");
 
-    AuctionHouse new_inn = new AuctionHouse("New Inn Auctionhouse");
-
     public static boolean item_test_lot_get() {
         boolean truth = false;
         if (Objects.equals(i1.getLot(), "90182")) {
