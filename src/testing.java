@@ -123,6 +123,14 @@ public class testing {
         return Objects.equals(new_inn.getItems(), items);
     }
 
+    public static boolean ah_test_items_set(){
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
+        ArrayList<Item> test = new ArrayList<>();
+        test.add(i2);
+        new_inn.setItems(test);
+        return Objects.equals(new_inn.getItems(), test);
+    }
+
 
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
@@ -220,6 +228,7 @@ public class testing {
         System.out.println("Auction house tests");
         System.out.println(ah_test_name_get());
         System.out.println(ah_test_name_set());
+        System.out.println(ah_test_items_get());
         System.out.println(ah_test_items_get());
         System.out.println(price_test());
         System.out.println(average_test());
