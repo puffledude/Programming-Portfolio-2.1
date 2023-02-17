@@ -139,6 +139,13 @@ public class testing {
         return Objects.equals(new_inn.getItems(), test);
     }
 
+    public static boolean ah_test_get_item(){
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
+        new_inn.addItem(i1);
+        Item test = new_inn.getItem(0);
+        return Objects.equals(test, i1);
+    }
+
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
         new_inn.addItem(i1);
@@ -237,6 +244,8 @@ public class testing {
         System.out.println("Name setter: "+ah_test_name_set());
         System.out.println("Item getter: "+ah_test_items_get());
         System.out.println("Item setter: "+ah_test_items_set());
+        System.out.println("Adding items: "+ ah_test_add_item());
+        System.out.println("Get an individual item: "+ ah_test_get_item());
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
