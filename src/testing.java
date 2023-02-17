@@ -217,6 +217,9 @@ public class testing {
         System.out.println(item_test_price_set());
         System.out.println(item_test_year_get());
         System.out.println(item_test_year_set());
+        System.out.println(item_test_type_get());
+        System.out.println(item_test_type_set_true());
+        System.out.println(item_test_set_false());
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
