@@ -250,8 +250,8 @@ public class testing {
         System.out.println("Get the average price of a year from an Auction-house: "+average_test());
         System.out.println("Get the list of all items in an Auction-house higher than a given price: "+list_test());
         System.out.println("Reporting tests");
-        System.out.println(All_time_highest());
-        System.out.println(Highauctiontest());
-        System.out.println(Greateralltest());
+        System.out.println("Get the item that sold for the highest price from all Auction-houses: "+All_time_highest());
+        System.out.println("Get the auction house with the highest average price for a given year: "+Highauctiontest());
+        System.out.println("Get a list of all items above a given price from all Auction-houses: "+Greateralltest());
     }
 }
