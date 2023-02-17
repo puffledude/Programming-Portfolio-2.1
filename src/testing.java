@@ -104,7 +104,6 @@ public class testing {
         catch (IllegalArgumentException ex){
             truth = true;
         }
-
         return truth;
     }
 
@@ -113,6 +112,11 @@ public class testing {
         return Objects.equals(new_inn.getName(), "New Inn Auction-house");
     }
 
+    public static boolean ah_name_set(){
+        AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
+        new_inn.setName("New Town Auction-house");
+        return Objects.equals(new_inn.getName(), "New Town Auction-house");
+    }
 
     public static boolean price_test(){
         AuctionHouse new_inn = new AuctionHouse("New Inn Auction-house");
@@ -208,6 +212,8 @@ public class testing {
         System.out.println(item_test_type_set_true());
         System.out.println(item_test_set_false());
         System.out.println("Auction house tests");
+        System.out.println(ah_name_get());
+        System.out.println(ah_name_set());
         System.out.println(price_test());
         System.out.println(average_test());
         System.out.println(list_test());
