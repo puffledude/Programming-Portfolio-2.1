@@ -56,7 +56,9 @@ public class ReportingIO {
         double price;
         try{
             price = Double.parseDouble(input.nextLine());
-
+            if (price <0){
+                throw new NumberFormatException();
+            }
         }
         catch (NumberFormatException ex){
             System.out.println("Invalid input");
@@ -69,10 +71,12 @@ public class ReportingIO {
     private static int item_year_get(){
         System.out.println("Enter the year the item was sold");
         Scanner input = new Scanner(System.in);
-
         int year;
         try{
             year = Integer.parseInt(input.nextLine());
+            if (year <0){
+                throw new NumberFormatException();
+            }
         }
         catch (NumberFormatException ex){
             System.out.println("Invalid input");
