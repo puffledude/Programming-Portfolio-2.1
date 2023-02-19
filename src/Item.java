@@ -55,8 +55,9 @@ public class Item {
         String[] valid = {"Sculpture", "Painting", "Furniture"};
         boolean correct = false;
         for (String element: valid){
-            if (element.equals(type)){
+            if (element.equals(type)) {
                 correct = true;
+                break;
             }
         }
         if (correct){
