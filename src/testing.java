@@ -45,11 +45,7 @@ public class testing {
     }
 
     public static boolean item_test_price_get() {
-        boolean truth = false;
-        if (i1.getPrice() == 450) {
-            truth = true;
-        }
-        return truth;
+        return i1.getPrice() == 450;
 
     }
 
