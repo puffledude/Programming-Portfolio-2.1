@@ -19,7 +19,7 @@ public class Item {
 
     public String getLot() {  // Gets lot element of an item
         return lot;
-    }
+    }  // Getters and setters for the values in Items
 
     public void setLot(String lot) {  //Sets lot number
         this.lot = lot;
@@ -51,10 +51,10 @@ public class Item {
         return type;
     }
 
-    public void setType(String type) {
+    public void setType(String type) {  // Validation for Item Type
         String[] valid = {"Sculpture", "Painting", "Furniture"};
         boolean correct = false;
-        for (String element: valid){
+        for (String element: valid){  // If the string is in the array, it is valid
             if (element.equals(type)) {
                 correct = true;
                 break;
@@ -63,7 +63,7 @@ public class Item {
         if (correct){
             this.type = type;
         }
-        else{
+        else{  // If not valid, throw exception
             throw new IllegalArgumentException();
         }
 
