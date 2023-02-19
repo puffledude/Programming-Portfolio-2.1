@@ -56,7 +56,7 @@ public class Item {
             this.year = year;}
 
         else{
-            throw new IllegalArgumentException();
+            throw new NumberFormatException();
         }
     }
 
@@ -77,7 +77,7 @@ public class Item {
             this.type = type;
         }
         else{  // If not valid, throw exception
-            throw new IllegalArgumentException();
+            throw new NumberFormatException();
         }
 
     }
