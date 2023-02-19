@@ -51,7 +51,14 @@ public class Item {
         return year;
     }
 
-    public void setYear(int year) { this.year = year;}
+    public void setYear(int year) {
+        if (year>0){
+            this.year = year;}
+
+        else{
+            throw new IllegalArgumentException();
+        }
+    }
 
     public String getType() {
         return type;
