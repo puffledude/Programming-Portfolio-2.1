@@ -2,6 +2,15 @@ package src;
 
 public class Item {
 
+    /**
+     * @param lot
+     * @param buyer
+     * @param price
+     * @param year
+     * @param type
+     */
+
+
     //Constructor for Item class
     public Item(String lot, String buyer, double price, int year, String type){
         setLot(lot);  // Uses setter methods to ensure validation
