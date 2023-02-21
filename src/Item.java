@@ -3,11 +3,11 @@ package src;
 public class Item {
 
     /**
-     * @param lot Lot Number of the item
-     * @param buyer The name of the buyer
-     * @param price The price the item was sold for
-     * @param year The year the item was sold
-     * @param type The type of item that was sold. Either Painting, Sculpture or Furniture
+     * @param lot String. Lot Number of the item
+     * @param buyer String. The name of the buyer
+     * @param price Double. The price the item was sold for. Cannot be negative
+     * @param year Integer. The year the item was sold. Cannot be negatice
+     * @param type String. The type of item that was sold. Either Painting, Sculpture or Furniture
      */
 
 
@@ -48,7 +48,7 @@ public class Item {
 
     public void setPrice(double price) {
 
-        if (price>0){
+        if (price>0){ // If the price is less than 0, throw an exception
             this.price = price;
         }
         else {
