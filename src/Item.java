@@ -61,7 +61,7 @@ public class Item {
     }
 
     public void setYear(int year) {
-        if (year>0){
+        if (year>0){  // If the year is less than 0, throw an exception
             this.year = year;}
 
         else{
