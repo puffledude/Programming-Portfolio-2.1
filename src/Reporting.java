@@ -25,7 +25,10 @@ public class Reporting {
     }
 
 
-
+    /**
+     * Gets the item that sold for the highest price across the whole system.
+     * @return Returns an Item
+     */
     public Item Highestrecorded(){
         int length = Auctionhouses.size();
         Item[] high_list = new Item[length];
@@ -43,6 +46,13 @@ public class Reporting {
         }
         return  Highest;
     }
+
+    /**
+     *
+     * @param year
+     * @return
+     */
+
     public AuctionHouse HighestAuctionhouse(int year){
         AuctionHouse highest = Auctionhouses.get(0);
         for (AuctionHouse ah: Auctionhouses){
