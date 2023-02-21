@@ -2,6 +2,11 @@ package src;
 import java.util.ArrayList; // Imports ArrayList class
 
 public class AuctionHouse {
+
+    /**
+     *
+     * @param name Name of the Auction house
+     */
     public AuctionHouse(String name){  // Constructor for AuctionHouse class
         setName(name);
         this.items = new ArrayList<>();
@@ -29,6 +34,11 @@ public class AuctionHouse {
     }
     public void addItem(Item new_item){this.items.add(new_item);}
 
+    /**
+     *
+     * @return Returns the item with the highest price in the system.
+     */
+
     public Item Highestprice() {
         Item highest = null;  //prevents errors where the array is empty and cannot return
         double max = 0;
@@ -39,6 +49,13 @@ public class AuctionHouse {
             }
 
         }return highest;}
+
+
+    /**
+     *
+     * @param year The year you wish to find the average price for.
+     * @return Returns a double that is the average price of all items sold in a year
+     */
 
     public double Averageprice(int year){  // Gets average price of items in a given year
         double average;
@@ -62,6 +79,12 @@ public class AuctionHouse {
 
         return average;  // returns average
     }
+
+    /**
+     *
+     * @param amount The amount of which you wish to find all items sold above.
+     * @return Returns an Arraylist with all items sold above the given amount.
+     */
     public ArrayList<Item> Pricelist(double amount){
         ArrayList<Item> price_list = new ArrayList<>();
         for (Item item: items){
