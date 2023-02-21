@@ -85,19 +85,19 @@ public class AuctionHouse {
      * @param amount The amount of which you wish to find all items sold above.
      * @return Returns an Arraylist with all items sold above the given amount.
      */
-    public ArrayList<Item> Pricelist(double amount){
-        ArrayList<Item> price_list = new ArrayList<>();
-        for (Item item: items){
+    public ArrayList<Item> Pricelist(double amount){ // Returns all items in an Arraylist above amount
+        ArrayList<Item> price_list = new ArrayList<>();  // Create new Arraylist
+        for (Item item: items){ // For any items with a price above amount, add to Arraylist
             if (item.getPrice() > amount){
                 price_list.add(item);
             }
         }
-        return price_list;
+        return price_list;  // Return Arraylist
     }
 
     /**
      * Returns the details of the Auction house and all the items withing it.
-     * @return
+     * @return Returns string with the details of the Auction house and its items.
      */
 
     @Override
