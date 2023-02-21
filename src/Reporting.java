@@ -1,7 +1,5 @@
 package src;
-
 import java.util.ArrayList;
-import java.util.Arrays;
 
 public class Reporting {
 
@@ -25,6 +23,8 @@ public class Reporting {
     public void addAuctionHouse(AuctionHouse Ah){
         this.Auctionhouses.add(Ah);
     }
+
+
 
     public Item Highestrecorded(){
         int length = Auctionhouses.size();
