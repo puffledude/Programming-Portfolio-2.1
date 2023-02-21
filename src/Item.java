@@ -3,11 +3,11 @@ package src;
 public class Item {
 
     /**
-     * @param lot
-     * @param buyer
-     * @param price
-     * @param year
-     * @param type
+     * @param lot Lot Number of the item
+     * @param buyer The name of the buyer
+     * @param price The price the item was sold for
+     * @param year The year the item was sold
+     * @param type The type of item that was sold. Either Painting, Sculpture or Furniture
      */
 
 
