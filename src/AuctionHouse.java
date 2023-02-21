@@ -4,7 +4,7 @@ import java.util.ArrayList; // Imports ArrayList class
 public class AuctionHouse {
 
     /**
-     *
+     * Constructor of the Auction house class
      * @param name Name of the Auction house
      */
     public AuctionHouse(String name){  // Constructor for AuctionHouse class
@@ -52,9 +52,9 @@ public class AuctionHouse {
 
 
     /**
-     *
+     * Gets the average price of all items sold in a given year
      * @param year The year you wish to find the average price for.
-     * @return Returns a double that is the average price of all items sold in a year
+     * @return Returns the average as a double
      */
 
     public double Averageprice(int year){  // Gets average price of items in a given year
@@ -81,7 +81,7 @@ public class AuctionHouse {
     }
 
     /**
-     *
+     * Gets all items above a given price in the Auction house
      * @param amount The amount of which you wish to find all items sold above.
      * @return Returns an Arraylist with all items sold above the given amount.
      */
