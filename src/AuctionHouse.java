@@ -95,6 +95,11 @@ public class AuctionHouse {
         return price_list;
     }
 
+    /**
+     * Returns the details of the Auction house and all the items withing it.
+     * @return
+     */
+
     @Override
     public String toString() {
         return "AuctionHouse{" +
