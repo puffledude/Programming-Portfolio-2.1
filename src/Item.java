@@ -91,6 +91,10 @@ public class Item {
 
     }
 
+    /**
+     * toString method to output the elements of the item.
+     * @return Returns string containing the details of the items
+     */
     @Override
     public String toString() {
         return "Item{" +
